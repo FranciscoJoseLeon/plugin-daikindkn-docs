@@ -4,12 +4,8 @@ Plugin Jeedom permettant de contrôler et superviser les climatiseurs Daikin éq
 
 ## Installation et configuration
 1. Installez et activez le plugin depuis **Plugins → Gestion des plugins**.
-2. Renseignez votre **Email** et votre **Mot de passe** DKN Cloud (`dkn.airzonecloud.com`), puis sauvegardez.
+2. Renseignez votre **Email** et votre **Mot de passe** DKN Cloud (`dkn.airzonecloud.com`), choisissez la langue du widget si besoin, puis sauvegardez.
 3. Cliquez sur **Synchroniser les unités** pour découvrir automatiquement vos installations et unités Daikin.
-
-## Commandes disponibles
-* **Informations :** État (`power`), Mode (`mode_name` / `mode_raw`), Température ambiante (`local_temp`), Consigne (`target_temp`, `cold_consign`, `heat_consign`), Vitesse de ventilation (`fan_speed`), Scénario (`scenary`), En ligne (`online`) et Erreurs (`machine_errors`).
-* **Actions :** Allumer (`on`), Éteindre (`off`), Régler consigne (`set_target_temp`), Changer mode (`set_mode` : Froid, Chaud, Ventilation, Auto, Sec/Déshumidification), Régler vitesse (`set_fan_speed`), Changer scénario (`set_scenary`) et Rafraîchir (`refresh`).
 
 ## Design du widget
 Dans l'onglet **Équipement**, choisissez le style visuel du widget :
@@ -18,5 +14,24 @@ Dans l'onglet **Équipement**, choisissez le style visuel du widget :
 * **Daikin Madoka BRC1HHDW** (cercle noir)
 * **Compact Moderne** (accès direct en 1 clic)
 
-## Compatibilité Alexa et Google Home / Gemini (`gsh`)
-Les commandes utilisent les types génériques Jeedom (`THERMOSTAT_*`, `ENERGY_*`). Associez votre équipement dans les plugins officiels **`Google Smarthome` (`gsh`)** ou **`Alexa` (`alexa`)** en tant que **Thermostat / Climatisation**.
+## Commandes disponibles
+* **Informations :** Connecté (`online`), État (`power`), Température ambiante (`local_temp`), Consigne (`target_temp`, `cold_consign`, `heat_consign`), Vitesse de ventilation (`fan_speed`), Mode (`mode_name` / `mode_raw`), Mode Alexa/ASH (`alexa_mode`), Scénario (`scenary`) et Erreurs (`machine_errors`).
+* **Actions :** Rafraîchir (`refresh`), Allumer (`on`), Éteindre (`off`), Régler consigne (`set_target_temp`), Changer mode (`set_mode` : Éteint, Froid, Chaud, Ventilation, Auto, Sec), Boutons directs de mode (`mode_heat`, `mode_cool`, `mode_auto`, `mode_off`), Régler vitesse (`set_fan_speed`) et Changer scénario (`set_scenary`).
+
+## Association rapide avec Alexa (`ash`) et Google Home / Gemini (`gsh`)
+Le plugin configure **automatiquement** tous les types génériques requis lors de la synchronisation (`THERMOSTAT_TEMPERATURE`, `THERMOSTAT_SETPOINT`, `THERMOSTAT_SET_SETPOINT`, `THERMOSTAT_STATE`, `THERMOSTAT_MODE` au format standard `OFF/HEAT/COOL/AUTO`, `THERMOSTAT_SET_MODE`, `ENERGY_ON` et `ENERGY_OFF`). **Aucune configuration manuelle des types génériques n'est nécessaire.**
+
+### Alexa (plugin officiel `ash`)
+1. Allez dans **Plugins → Communication → Alexa (`ash`)**.
+2. Sur la ligne de votre climatiseur Daikin :
+   * Cochez **Transmettre**.
+   * Dans **Type**, sélectionnez **`Climatisation`** (recommandé) ou `Thermostat`.
+   * Dans **Pseudo**, indiquez le nom vocal souhaité (ex. `Climatisation Salon`).
+3. Cliquez sur **Sauvegarder** en haut à droite dans **ASH**.
+4. Dites à votre enceinte : ***"Alexa, découvre mes appareils"***.
+5. Vous pouvez maintenant le piloter depuis l'application Alexa ou à la voix (*"Alexa, mets Climatisation Salon à 22 degrés"*, *"Alexa, mets Climatisation Salon en mode froid / chaud / auto / éteint"*).
+
+### Google Assistant / Google Home / Gemini (plugin officiel `gsh`)
+1. Allez dans **Plugins → Communication → Google Smarthome (`gsh`)**.
+2. Cochez **Transmettre**, sélectionnez **Type = `Thermostat`** et cliquez sur **Sauvegarder**.
+3. Dites : ***"Ok Google, synchronise mes appareils"***.

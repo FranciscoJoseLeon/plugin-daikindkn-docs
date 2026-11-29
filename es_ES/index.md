@@ -3,17 +3,35 @@
 Plugin para controlar equipos de aire acondicionado Daikin equipados con el controlador Wi-Fi **ES.DKNWSERVER** a través de la nube DKN (`dkn.airzonecloud.com`).
 
 ## Instalación y configuración
-1. Copia la carpeta `daikindkn` en `/var/www/html/plugins/` de tu servidor Jeedom (o instálalo como archivo ZIP desde el gestor de plugins si está habilitado).
-2. Activa el plugin desde **Plugins → Gestión de plugins**.
-3. Introduce tu **Email** y **Contraseña** de DKN Cloud (`dkn.airzonecloud.com`) y guarda la configuración.
-4. Pulsa **Sincronizar unidades** para descubrir automáticamente tus instalaciones y equipos Daikin.
+1. Instala y activa el plugin desde **Plugins → Gestión de plugins**.
+2. Introduce tu **Email** y **Contraseña** de DKN Cloud (`dkn.airzonecloud.com`), elige el idioma del widget si lo deseas y guarda.
+3. Pulsa **Sincronizar unidades** para descubrir automáticamente tus instalaciones y equipos Daikin.
+
+## Diseño del widget
+En la pestaña **Equipo** de cada unidad puedes elegir el aspecto del mando:
+* **Daikin BRC1E53** (LCD azul retroiluminado + ruleta central y menú interno)
+* **Daikin BRC1D52** (clásico LCD gris)
+* **Daikin Madoka BRC1HHDW** (esfera circular negra)
+* **Compacto Moderno** (acceso directo en 1 clic)
 
 ## Comandos disponibles
-* **Información:** Estado (`power`), Modo (`mode_name` / `mode_raw`), Temperatura Ambiente (`local_temp`), Consigna (`target_temp`, `cold_consign`, `heat_consign`), Velocidad del ventilador (`fan_speed`), Escenario (`scenary`), Conectado (`online`) y Errores (`machine_errors`).
-* **Acciones:** Encender (`on`), Apagar (`off`), Fijar Consigna (`set_target_temp`), Cambiar Modo (`set_mode`: Frío, Calor, Ventilación, Auto, Seco/Deshumidificación), Fijar Velocidad (`set_fan_speed`), Cambiar Escenario (`set_scenary`) y Actualizar (`refresh`).
+* **Información:** Conectado (`online`), Estado (`power`), Temperatura Ambiente (`local_temp`), Consigna (`target_temp`, `cold_consign`, `heat_consign`), Velocidad del ventilador (`fan_speed`), Modo (`mode_name` / `mode_raw`), Modo Alexa/ASH (`alexa_mode`), Escenario (`scenary`) y Errores (`machine_errors`).
+* **Acciones:** Actualizar (`refresh`), Encender (`on`), Apagar (`off`), Fijar Consigna (`set_target_temp`), Cambiar Modo (`set_mode`: Apagado, Frío, Calor, Ventilación, Auto, Seco), Botones directos de modo (`mode_heat`, `mode_cool`, `mode_auto`, `mode_off`), Fijar Velocidad (`set_fan_speed`) y Cambiar Escenario (`set_scenary`).
 
-## Compatibilidad con Alexa y Google Home / Gemini (`gsh`)
-Los comandos ya incluyen los tipos genéricos estándar de Jeedom (`THERMOSTAT_*`, `ENERGY_*`). Para usarlo por voz:
-1. Instala el plugin oficial **`Google Smarthome` (`gsh`)** (compatible con Google Assistant y Gemini en Google Home) y/o **`Alexa` (`alexa`)**.
-2. Activa tu equipo `daikindkn` como **Termostato / Climatización** y mapea los modos (`Frío` → `cool`, `Calor` → `heat`, `Auto` → `auto`, `Ventilación` → `fan-only`, `Seco` → `dry`, `Apagado` → `off`).
-3. Sincroniza tus dispositivos en Google Home o Alexa.
+## Emparejamiento rápido con Alexa (`ash`) y Google Home / Gemini (`gsh`)
+El plugin configura **automáticamente** todos los tipos genéricos necesarios al sincronizar (`THERMOSTAT_TEMPERATURE`, `THERMOSTAT_SETPOINT`, `THERMOSTAT_SET_SETPOINT`, `THERMOSTAT_STATE`, `THERMOSTAT_MODE` en formato `OFF/HEAT/COOL/AUTO`, `THERMOSTAT_SET_MODE`, `ENERGY_ON` y `ENERGY_OFF`). **No tienes que modificar ningún tipo genérico manualmente.**
+
+### Alexa (plugin oficial `ash`)
+1. Ve a **Plugins → Comunicación → Alexa (`ash`)**.
+2. En la fila de tu equipo Daikin:
+   * Marca **Transmitir** (`Transmettre`).
+   * En **Tipo** (`Type`), selecciona **`Climatización`** (`Climatisation`, recomendado) o `Thermostat`.
+   * En **Alias** (`Pseudo`), pon el nombre con el que quieras llamarlo por voz (por ejemplo, `Aire Acondicionado` o `Clima Salón`).
+3. Pulsa **Guardar** (`Sauvegarder`) arriba a la derecha en **ASH**.
+4. Di a tu altavoz: ***"Alexa, descubre mis dispositivos"***.
+5. Ya puedes controlarlo desde la app de Alexa o por voz (*"Alexa, pon Aire Acondicionado a 22 grados"*, *"Alexa, pon Aire Acondicionado en modo frío / calor / automático / apagado"*).
+
+### Google Assistant / Google Home / Gemini (plugin oficial `gsh`)
+1. Ve a **Plugins → Comunicación → Google Smarthome (`gsh`)**.
+2. Marca **Transmitir**, selecciona **Tipo = `Thermostat`** y pulsa **Guardar**.
+3. Di: ***"Ok Google, sincroniza mis dispositivos"***.
