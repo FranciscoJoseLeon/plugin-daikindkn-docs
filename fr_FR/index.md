@@ -32,6 +32,7 @@ Le plugin configure **automatiquement** tous les types génériques requis lors 
 5. Vous pouvez maintenant le piloter depuis l'application Alexa ou à la voix (*"Alexa, mets Climatisation Salon à 22 degrés"*, *"Alexa, mets Climatisation Salon en mode froid / chaud / auto / éteint"*).
 
 ### Google Assistant / Google Home / Gemini (plugin officiel `gsh`)
+*(Remarque : ces étapes sont fournies à titre indicatif et peuvent varier selon la version du plugin `gsh` ou de Google Home).*
 1. Allez dans **Plugins → Communication → Google Smarthome (`gsh`)**.
 2. Cochez **Transmettre**, sélectionnez **Type = `Thermostat`** et cliquez sur **Sauvegarder**.
 3. Dites : ***"Ok Google, synchronise mes appareils"***.

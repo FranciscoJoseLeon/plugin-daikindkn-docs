@@ -32,6 +32,7 @@ The plugin **automatically** sets all required Jeedom generic types during sync 
 5. You can now control it from the Alexa app or by voice (*"Alexa, set Living Room AC to 22 degrees"*, *"Alexa, set Living Room AC to cool / heat / auto / off"*).
 
 ### Google Assistant / Google Home / Gemini (official `gsh` plugin)
+*(Note: these steps are indicative and may vary depending on the `gsh` plugin version or Google Home updates).*
 1. Go to **Plugins → Communication → Google Smarthome (`gsh`)**.
 2. Check **Transmit**, set **Type = `Thermostat`**, and click **Save**.
 3. Say: ***"Ok Google, sync my devices"***.
