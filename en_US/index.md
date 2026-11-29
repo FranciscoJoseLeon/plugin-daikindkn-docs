@@ -15,8 +15,8 @@ In the **Device** tab, choose the controller visual style:
 * **Modern Compact** (1-click direct access)
 
 ## Available Commands
-* **Info:** Online (`online`), State (`power`), Room Temperature (`local_temp`), Setpoint (`target_temp`, `cold_consign`, `heat_consign`), Fan Speed (`fan_speed`), Mode (`mode_name` / `mode_raw`), Alexa/ASH Mode (`alexa_mode`), Preset (`scenary`), and Errors (`machine_errors`).
-* **Actions:** Refresh (`refresh`), Turn On (`on`), Turn Off (`off`), Set Temperature (`set_target_temp`), Set Mode (`set_mode`: Off, Cool, Heat, Fan, Auto, Dry), Direct mode buttons (`mode_heat`, `mode_cool`, `mode_auto`, `mode_off`), Set Fan Speed (`set_fan_speed`), and Set Preset (`set_scenary`).
+* **Info:** Online (`online`), State (`power`), Room Temperature (`local_temp`), Setpoint (`target_temp`, `cold_consign`, `heat_consign`), Fan Speed (`fan_speed`), Mode (`mode_name` / `mode_raw`), Alexa/ASH Mode (`alexa_mode`), Preset (`scenary`), Errors (`machine_errors`), Sleep Timer (`sleep_time`), Unoccupied Min/Max (`min_temp_unoccupied`, `max_temp_unoccupied`), DKN Schedule (`progs_enabled`), and Last Connection (`connection_date`).
+* **Actions:** Refresh (`refresh`), Turn On (`on`), Turn Off (`off`), Set Temperature (`set_target_temp`), Set Mode (`set_mode`: Off, Cool, Heat, Fan, Auto, Dry), Direct mode buttons (`mode_heat`, `mode_cool`, `mode_auto`, `mode_off`), Set Fan Speed (`set_fan_speed`), Set Preset (`set_scenary`), Set Sleep Timer (`set_sleep_time`), Set Unoccupied Limits (`set_min_temp_unoccupied`, `set_max_temp_unoccupied`), and Enable/Disable Schedule (`progs_on`, `progs_off`).
 
 ## Quick Pairing with Alexa (`ash`) & Google Home / Gemini (`gsh`)
 The plugin **automatically** sets all required Jeedom generic types during sync (`THERMOSTAT_TEMPERATURE`, `THERMOSTAT_SETPOINT`, `THERMOSTAT_SET_SETPOINT`, `THERMOSTAT_STATE`, `THERMOSTAT_MODE` outputting `OFF/HEAT/COOL/AUTO`, `THERMOSTAT_SET_MODE`, `ENERGY_ON`, and `ENERGY_OFF`). **No manual generic type editing is required.**
