@@ -4,8 +4,8 @@ Plugin para controlar equipos de aire acondicionado Daikin equipados con el cont
 
 ## Instalación y configuración
 1. Instala y activa el plugin desde **Plugins → Gestión de plugins**.
-2. Introduce tu **Email** y **Contraseña** de DKN Cloud (`dkn.airzonecloud.com`), elige el idioma del widget si lo deseas y guarda.
-3. Pulsa **Sincronizar unidades** para descubrir automáticamente tus instalaciones y equipos Daikin.
+2. Introduce tu **Email** y **Contraseña** de DKN Cloud (`dkn.airzonecloud.com`), elige el idioma del widget si lo deseas y **pulsa Guardar** (arriba a la derecha).
+3. Una vez guardada la configuración, pulsa **Sincronizar unidades** para descubrir automáticamente tus instalaciones y equipos Daikin.
 
 ## Diseño del widget
 En la pestaña **Equipo** de cada unidad puedes elegir el aspecto del mando:

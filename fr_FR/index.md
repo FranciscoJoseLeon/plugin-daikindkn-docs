@@ -4,8 +4,8 @@ Plugin Jeedom permettant de contrôler et superviser les climatiseurs Daikin éq
 
 ## Installation et configuration
 1. Installez et activez le plugin depuis **Plugins → Gestion des plugins**.
-2. Renseignez votre **Email** et votre **Mot de passe** DKN Cloud (`dkn.airzonecloud.com`), choisissez la langue du widget si besoin, puis sauvegardez.
-3. Cliquez sur **Synchroniser les unités** pour découvrir automatiquement vos installations et unités Daikin.
+2. Renseignez votre **Email** et votre **Mot de passe** DKN Cloud (`dkn.airzonecloud.com`), choisissez la langue du widget si besoin, puis **cliquez impérativement sur Sauvegarder** (en haut à droite).
+3. Une fois la configuration enregistrée, cliquez sur **Synchroniser les unités** pour découvrir automatiquement vos installations et unités Daikin.
 
 ## Design du widget
 Dans l'onglet **Équipement**, choisissez le style visuel du widget :

@@ -4,8 +4,8 @@ Jeedom plugin to control and monitor Daikin air conditioning units equipped with
 
 ## Installation & Configuration
 1. Install and enable the plugin from **Plugins → Plugin Management**.
-2. Enter your DKN Cloud **Email** and **Password** (`dkn.airzonecloud.com`), choose your preferred widget language if needed, and save.
-3. Click **Sync devices** to automatically discover your Daikin installations and units.
+2. Enter your DKN Cloud **Email** and **Password** (`dkn.airzonecloud.com`), choose your preferred widget language if needed, and **click Save** (top right).
+3. Once saved, click **Sync devices** to automatically discover your Daikin installations and units.
 
 ## Widget Design
 In the **Device** tab, choose the controller visual style:
